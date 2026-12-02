@@ -1,0 +1,6 @@
+{
+  "name": "QRLens",
+  "description": "Fast, privacy-first QR code & barcode scanner, generator, and inventory manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

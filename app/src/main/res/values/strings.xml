@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">QRLens</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="scanner_permission_title">Camera Access Needed</string>
+    <string name="scanner_permission_rationale">QRLens uses your camera solely on-device to detect QR codes and barcodes in real time. No camera frames leave your device.</string>
+    <string name="scanner_permission_grant">Allow Camera</string>
+    <string name="scanner_permission_settings">Open App Settings</string>
+    <string name="scanner_scan_image">Scan Image</string>
+    <string name="scanner_help">Help</string>
+    <string name="scanner_torch">Toggle flashlight</string>
+    <string name="scanner_flip_camera">Switch camera</string>
+    <string name="scanner_status_ready">Align a QR code or barcode inside the frame</string>
+    <string name="scanner_status_paused">Scanner paused</string>
+    <string name="scanner_resume">Resume Scanning</string>
+
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_edit_note">Notes &amp; Inventory</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_generate_qr">Generate QR</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <string name="about_privacy_summary">QRLens processes all camera frames, image scans, QR code generation, and history storage locally on your device. No analytics, tracking SDKs, or cloud uploads are used.</string>
+</resources>
